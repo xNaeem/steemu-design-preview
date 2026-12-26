@@ -1,0 +1,1 @@
+import{p as e}from"./index-CA7Tis1K.js";const n={getStudentTestCatalog:(...t)=>e("apps/student-web/tests/client.ts:getStudentTestCatalog",t),startStudentRuntimeAttempt:(...t)=>e("apps/student-web/tests/client.ts:startStudentRuntimeAttempt",t)};export{n as s};

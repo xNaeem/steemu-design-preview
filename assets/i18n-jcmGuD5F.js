@@ -1,0 +1,1 @@
+const E={title:"إدارة المستخدمين",description:"راجع حسابات المستخدمين وحالاتهم وأدوارهم واشتراكاتهم.",status:{ACTIVE:"نشط",PENDING_VERIFICATION:"بانتظار التحقق",SUSPENDED:"موقوف",DELETED:"محذوف"},broadRole:{ADMIN:"إداري",STUDENT:"طالب"}};export{E as a};

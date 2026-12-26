@@ -1,0 +1,386 @@
+[
+  {
+    "route": "/",
+    "example": "/"
+  },
+  {
+    "route": "/admin",
+    "example": "/admin"
+  },
+  {
+    "route": "/admin/ai",
+    "example": "/admin/ai"
+  },
+  {
+    "route": "/admin/ai/content-assistance",
+    "example": "/admin/ai/content-assistance"
+  },
+  {
+    "route": "/admin/ai/prompts",
+    "example": "/admin/ai/prompts"
+  },
+  {
+    "route": "/admin/ai/report-configuration",
+    "example": "/admin/ai/report-configuration"
+  },
+  {
+    "route": "/admin/ai/review-queue",
+    "example": "/admin/ai/review-queue"
+  },
+  {
+    "route": "/admin/ai/usage-controls",
+    "example": "/admin/ai/usage-controls"
+  },
+  {
+    "route": "/admin/analytics",
+    "example": "/admin/analytics"
+  },
+  {
+    "route": "/admin/analytics/conversion-funnel",
+    "example": "/admin/analytics/conversion-funnel"
+  },
+  {
+    "route": "/admin/analytics/revenue",
+    "example": "/admin/analytics/revenue"
+  },
+  {
+    "route": "/admin/analytics/student-performance",
+    "example": "/admin/analytics/student-performance"
+  },
+  {
+    "route": "/admin/analytics/tests",
+    "example": "/admin/analytics/tests"
+  },
+  {
+    "route": "/admin/audit",
+    "example": "/admin/audit"
+  },
+  {
+    "route": "/admin/audit/admin-actions",
+    "example": "/admin/audit/admin-actions"
+  },
+  {
+    "route": "/admin/audit/auth-events",
+    "example": "/admin/audit/auth-events"
+  },
+  {
+    "route": "/admin/audit/billing-events",
+    "example": "/admin/audit/billing-events"
+  },
+  {
+    "route": "/admin/audit/content-changes",
+    "example": "/admin/audit/content-changes"
+  },
+  {
+    "route": "/admin/audit/security-events",
+    "example": "/admin/audit/security-events"
+  },
+  {
+    "route": "/admin/billing",
+    "example": "/admin/billing"
+  },
+  {
+    "route": "/admin/billing/entitlements",
+    "example": "/admin/billing/entitlements"
+  },
+  {
+    "route": "/admin/billing/payment-attempts",
+    "example": "/admin/billing/payment-attempts"
+  },
+  {
+    "route": "/admin/billing/payments",
+    "example": "/admin/billing/payments"
+  },
+  {
+    "route": "/admin/billing/subscriptions",
+    "example": "/admin/billing/subscriptions"
+  },
+  {
+    "route": "/admin/content",
+    "example": "/admin/content"
+  },
+  {
+    "route": "/admin/dashboard/system-snapshot",
+    "example": "/admin/dashboard/system-snapshot"
+  },
+  {
+    "route": "/admin/dashboard/today",
+    "example": "/admin/dashboard/today"
+  },
+  {
+    "route": "/admin/diagnostics",
+    "example": "/admin/diagnostics"
+  },
+  {
+    "route": "/admin/materials",
+    "example": "/admin/materials"
+  },
+  {
+    "route": "/admin/notifications",
+    "example": "/admin/notifications"
+  },
+  {
+    "route": "/admin/product/content-validation",
+    "example": "/admin/product/content-validation"
+  },
+  {
+    "route": "/admin/product/materials",
+    "example": "/admin/product/materials"
+  },
+  {
+    "route": "/admin/product/published-versions",
+    "example": "/admin/product/published-versions"
+  },
+  {
+    "route": "/admin/product/settings",
+    "example": "/admin/product/settings"
+  },
+  {
+    "route": "/admin/product/tests",
+    "example": "/admin/product/tests"
+  },
+  {
+    "route": "/admin/profile",
+    "example": "/admin/profile"
+  },
+  {
+    "route": "/admin/profile/preferences",
+    "example": "/admin/profile/preferences"
+  },
+  {
+    "route": "/admin/profile/security",
+    "example": "/admin/profile/security"
+  },
+  {
+    "route": "/admin/results",
+    "example": "/admin/results"
+  },
+  {
+    "route": "/admin/results/[reportId]",
+    "example": "/admin/results/preview-report-1"
+  },
+  {
+    "route": "/admin/support",
+    "example": "/admin/support"
+  },
+  {
+    "route": "/admin/support/contact-messages",
+    "example": "/admin/support/contact-messages"
+  },
+  {
+    "route": "/admin/support/contact-messages/[messageId]",
+    "example": "/admin/support/contact-messages/preview-message-1"
+  },
+  {
+    "route": "/admin/support/conversations",
+    "example": "/admin/support/conversations"
+  },
+  {
+    "route": "/admin/support/help-center",
+    "example": "/admin/support/help-center"
+  },
+  {
+    "route": "/admin/support/settings",
+    "example": "/admin/support/settings"
+  },
+  {
+    "route": "/admin/system/environment",
+    "example": "/admin/system/environment"
+  },
+  {
+    "route": "/admin/system/feature-flags",
+    "example": "/admin/system/feature-flags"
+  },
+  {
+    "route": "/admin/system/operations-checklist",
+    "example": "/admin/system/operations-checklist"
+  },
+  {
+    "route": "/admin/system/providers",
+    "example": "/admin/system/providers"
+  },
+  {
+    "route": "/admin/users",
+    "example": "/admin/users"
+  },
+  {
+    "route": "/admin/users/access-status",
+    "example": "/admin/users/access-status"
+  },
+  {
+    "route": "/admin/users/admins",
+    "example": "/admin/users/admins"
+  },
+  {
+    "route": "/admin/users/roles-permissions",
+    "example": "/admin/users/roles-permissions"
+  },
+  {
+    "route": "/admin/users/students",
+    "example": "/admin/users/students"
+  },
+  {
+    "route": "/admin/users/verification",
+    "example": "/admin/users/verification"
+  },
+  {
+    "route": "/admin/users/[userId]",
+    "example": "/admin/users/preview-user-1"
+  },
+  {
+    "route": "/admin/website",
+    "example": "/admin/website"
+  },
+  {
+    "route": "/admin/website/faq",
+    "example": "/admin/website/faq"
+  },
+  {
+    "route": "/admin/website/footer",
+    "example": "/admin/website/footer"
+  },
+  {
+    "route": "/admin/website/legal",
+    "example": "/admin/website/legal"
+  },
+  {
+    "route": "/admin/website/navigation",
+    "example": "/admin/website/navigation"
+  },
+  {
+    "route": "/admin/website/pages",
+    "example": "/admin/website/pages"
+  },
+  {
+    "route": "/admin/website/seo",
+    "example": "/admin/website/seo"
+  },
+  {
+    "route": "/admin-mfa",
+    "example": "/admin-mfa"
+  },
+  {
+    "route": "/auth/continue",
+    "example": "/auth/continue"
+  },
+  {
+    "route": "/billing/checkout/return",
+    "example": "/billing/checkout/return"
+  },
+  {
+    "route": "/demo/step-trial",
+    "example": "/demo/step-trial"
+  },
+  {
+    "route": "/exam/[attemptId]",
+    "example": "/exam/preview-attempt-1"
+  },
+  {
+    "route": "/forgot-password",
+    "example": "/forgot-password"
+  },
+  {
+    "route": "/legal",
+    "example": "/legal"
+  },
+  {
+    "route": "/login",
+    "example": "/login"
+  },
+  {
+    "route": "/placement/[testVersionId]",
+    "example": "/placement/preview-testVersion-1"
+  },
+  {
+    "route": "/register",
+    "example": "/register"
+  },
+  {
+    "route": "/reset-password",
+    "example": "/reset-password"
+  },
+  {
+    "route": "/staff-invitation",
+    "example": "/staff-invitation"
+  },
+  {
+    "route": "/student",
+    "example": "/student"
+  },
+  {
+    "route": "/student/billing/moyasar/return",
+    "example": "/student/billing/moyasar/return"
+  },
+  {
+    "route": "/student/checkout",
+    "example": "/student/checkout"
+  },
+  {
+    "route": "/student/materials",
+    "example": "/student/materials"
+  },
+  {
+    "route": "/student/notifications",
+    "example": "/student/notifications"
+  },
+  {
+    "route": "/student/profile",
+    "example": "/student/profile"
+  },
+  {
+    "route": "/student/reports/[reportId]",
+    "example": "/student/reports/preview-report-1"
+  },
+  {
+    "route": "/student/results",
+    "example": "/student/results"
+  },
+  {
+    "route": "/student/retry",
+    "example": "/student/retry"
+  },
+  {
+    "route": "/student/retry/sessions/[modernRetrySessionId]",
+    "example": "/student/retry/sessions/preview-modernRetrySession-1"
+  },
+  {
+    "route": "/student/subscription",
+    "example": "/student/subscription"
+  },
+  {
+    "route": "/student/subscription/success",
+    "example": "/student/subscription/success"
+  },
+  {
+    "route": "/student/support",
+    "example": "/student/support"
+  },
+  {
+    "route": "/student/support/[ticketId]",
+    "example": "/student/support/preview-ticket-1"
+  },
+  {
+    "route": "/student/tests",
+    "example": "/student/tests"
+  },
+  {
+    "route": "/student/tests/runtime-smoke",
+    "example": "/student/tests/runtime-smoke"
+  },
+  {
+    "route": "/student/tests/runtime-smoke/listening-audio-studio",
+    "example": "/student/tests/runtime-smoke/listening-audio-studio"
+  },
+  {
+    "route": "/student/tests/[testVersionId]",
+    "example": "/student/tests/preview-testVersion-1"
+  },
+  {
+    "route": "/student-step-up",
+    "example": "/student-step-up"
+  },
+  {
+    "route": "/verify-email",
+    "example": "/verify-email"
+  }
+]

@@ -1,0 +1,1 @@
+import{p as s}from"./index-CA7Tis1K.js";const a={list:(...e)=>s("apps/admin-web/results/client.ts:list",e),detail:(...e)=>s("apps/admin-web/results/client.ts:detail",e),changeLifecycle:(...e)=>s("apps/admin-web/results/client.ts:changeLifecycle",e),generateNarratives:(...e)=>s("apps/admin-web/results/client.ts:generateNarratives",e)};export{a};

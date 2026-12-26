@@ -1,0 +1,1 @@
+import{c as o}from"./createLucideIcon-CBZ7G2ZF.js";const e={name:"arrow-up-left",size:24,node:[["path",{d:"M7 17V7h10",key:"11bw93"}],["path",{d:"M17 17 7 7",key:"2786uv"}]]};e.node;const a=o(e);export{a as A};

@@ -1,0 +1,1 @@
+import{j as e}from"./index-CA7Tis1K.js";function i({href:t,prefetch:a,replace:n,scroll:o,...s}){const r=typeof t=="string"?t:t?.pathname??"/";return e.jsx("a",{...s,href:r.startsWith("/")?"#"+r:r})}export{i as L};
